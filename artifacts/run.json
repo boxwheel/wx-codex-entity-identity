@@ -1,0 +1,14 @@
+{
+  "command": "../.venv/bin/python -u analyze.py ../data/GlobalLandTemperaturesByCity.csv artifacts",
+  "working_directory": "wx-codex-entity-identity",
+  "seed": 2859,
+  "input": "GlobalLandTemperaturesByCity.csv",
+  "input_sha256": "9be86b51487f10e811a0ab43a75946739dfe7bea2342ddcd1f6bc48d51b8c493",
+  "download_command": "KAGGLE_API_TOKEN=<redacted> kaggle datasets download -d berkeleyearth/climate-change-earth-surface-temperature-data -p data --unzip",
+  "download_date_utc": "2026-07-11",
+  "python": "3.12.3",
+  "pandas": "3.0.3",
+  "numpy": "2.5.1",
+  "bootstrap_replicates": 200,
+  "bootstrap_block_years": 5
+}

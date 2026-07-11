@@ -1,0 +1,21 @@
+{
+  "raw_file": "../data/GlobalLandTemperaturesByCity.csv",
+  "sha256": "9be86b51487f10e811a0ab43a75946739dfe7bea2342ddcd1f6bc48d51b8c493",
+  "rows_window": 28728,
+  "window": "1950-01-01 through 2012-12-01",
+  "eligible_months": 756,
+  "labels": 3490,
+  "collision_labels": 18,
+  "collision_rate_pct": 0.5157593123209169,
+  "qualifying_coordinate_comparisons": 38,
+  "material_primary": 6,
+  "surviving_all_checks": 4,
+  "max_abs_diff_c_decade": 0.10022823249169847,
+  "max_abs_weighted_diff_c_decade": 0.0947189990137623,
+  "bootstrap": "paired 5-year moving-block resampling, 200 replicates, seed 2859",
+  "software": {
+    "python": "3.12.3",
+    "pandas": "3.0.3",
+    "numpy": "2.5.1"
+  }
+}
